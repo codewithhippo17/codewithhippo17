@@ -44,12 +44,7 @@ He is optimistic about the future of humanity, pending code review.
 
 </details>
 
-## Commits
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=codewithhippo17&bg_color=0d1117&color=e6edf3&line=e39a4e&point=e6edf3&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithhippo17&bg_color=ffffff&color=24292f&line=c2702a&point=24292f&hide_border=true" width="830" alt="Contribution graph">
-</picture>
 
 ## Hunting for
 
