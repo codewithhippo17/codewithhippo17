@@ -1,21 +1,41 @@
-# Hey, I’m **Elhaiba Hamza**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/loop-dark.svg">
+  <img src="images/loop-light.svg" width="830" alt="The Loop: write, compile, segfault, debug, peer review, repeat.">
+</picture>
 
+<a href="https://github.com/codewithhippo17?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/codewithhippo17?affiliations=OWNER&style=flat-square&label=total%20stars&labelColor=24292f&color=E39A4E" alt="Total stars" height="22"></a>&nbsp;
+<a href="https://github.com/codewithhippo17/Minishell"><img src="https://img.shields.io/github/stars/codewithhippo17/Minishell?style=flat-square&label=zshell&labelColor=24292f&color=57606a" alt="zshell stars" height="22"></a>&nbsp;
+<a href="https://github.com/codewithhippo17/Inception"><img src="https://img.shields.io/github/stars/codewithhippo17/Inception?style=flat-square&label=inception&labelColor=24292f&color=57606a" alt="inception stars" height="22"></a>&nbsp;
+<a href="https://github.com/transcandence/campusplusplus"><img src="https://img.shields.io/github/stars/transcandence/campusplusplus?style=flat-square&label=campus%2B%2B&labelColor=24292f&color=57606a" alt="campus++ stars" height="22"></a>
 
-Currently leveling up in **C++** and **Go**, while geeking out on *system architectures* and *AI-driven applications*.
+**Elhaiba Hamza** is a Moroccan software builder and a member of the
+[42 Network](https://42.fr). He is the founder of **Mazad**,
+a B2B platform for Morocco's vehicle auction market.
 
+## What he cares about
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/zeos12) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@elhaiba.hamza) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Big-Courage4739) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:elhaiba.hamza@proton.me) 
+He is optimistic about the future, pending code review.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=codewithhippo17&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=codewithhippo17&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=codewithhippo17&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+## What he's built
 
+**[zshell](https://github.com/codewithhippo17/Minishell)** <img src="https://img.shields.io/github/stars/codewithhippo17/Minishell?style=flat-square&label=%E2%98%85&labelColor=24292f&color=57606a" alt="stars">  
+<sub>A small Unix shell written in C: it parses your commands, pipes them, redirects them, and judges them silently.</sub>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=codewithhippo17&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+**[inception](https://github.com/codewithhippo17/Inception)** <img src="https://img.shields.io/github/stars/codewithhippo17/Inception?style=flat-square&label=%E2%98%85&labelColor=24292f&color=57606a" alt="stars">  
+<sub>A multi-container web stack built with Docker Compose: NGINX, WordPress and MariaDB, each in its own box.</sub>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**[campus++](https://github.com/transcandence/campusplusplus)** <img src="https://img.shields.io/github/stars/transcandence/campusplusplus?style=flat-square&label=%E2%98%85&labelColor=24292f&color=57606a" alt="stars">  
+<sub>A campus services platform, built as a team for 42's ft_transcendence.</sub>
+
+## Hunting for
+
+Interesting problems, and the bug that only happens in production.
+
+## Latest arc
+
+He is studying at 42, where projects are reviewed by peers and there are
+no teachers to blame.
+
+---
+
+<sub>This biography was written by someone who definitely is not Hamza.<sup>[citation needed]</sup></sub>
