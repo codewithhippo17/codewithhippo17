@@ -2,23 +2,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="images/loop-dark.svg">
   <img src="images/loop-light.svg" width="830" alt="The Loop: write, compile, segfault, debug, peer review, repeat.">
 </picture>
+ 
+<p><img src="https://img.shields.io/badge/C-57606a?style=flat-square&logo=c&logoColor=white&labelColor=24292f" alt="C" height="22"> <img src="https://img.shields.io/badge/C%2B%2B-57606a?style=flat-square&logo=cplusplus&logoColor=white&labelColor=24292f" alt="C++" height="22"> <img src="https://img.shields.io/badge/Python-57606a?style=flat-square&logo=python&logoColor=white&labelColor=24292f" alt="Python" height="22"> <img src="https://img.shields.io/badge/TypeScript-57606a?style=flat-square&logo=typescript&logoColor=white&labelColor=24292f" alt="TypeScript" height="22"> <img src="https://img.shields.io/badge/JavaScript-57606a?style=flat-square&logo=javascript&logoColor=white&labelColor=24292f" alt="JavaScript" height="22"> <img src="https://img.shields.io/badge/Go-57606a?style=flat-square&logo=go&logoColor=white&labelColor=24292f" alt="Go" height="22"> <img src="https://img.shields.io/badge/Shell-57606a?style=flat-square&logo=gnubash&logoColor=white&labelColor=24292f" alt="Shell" height="22"> <img src="https://img.shields.io/badge/Lua-57606a?style=flat-square&logo=lua&logoColor=white&labelColor=24292f" alt="Lua" height="22"> <img src="https://img.shields.io/badge/Nix-57606a?style=flat-square&logo=nixos&logoColor=white&labelColor=24292f" alt="Nix" height="22"></p>
+<p><img src="https://img.shields.io/badge/Next.js-57606a?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=24292f" alt="Next.js" height="22"> <img src="https://img.shields.io/badge/FastAPI-57606a?style=flat-square&logo=fastapi&logoColor=white&labelColor=24292f" alt="FastAPI" height="22"> <img src="https://img.shields.io/badge/Tailwind_CSS-57606a?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=24292f" alt="Tailwind CSS" height="22"> <img src="https://img.shields.io/badge/Docker-57606a?style=flat-square&logo=docker&logoColor=white&labelColor=24292f" alt="Docker" height="22"> <img src="https://img.shields.io/badge/NGINX-57606a?style=flat-square&logo=nginx&logoColor=white&labelColor=24292f" alt="NGINX" height="22"> <img src="https://img.shields.io/badge/MariaDB-57606a?style=flat-square&logo=mariadb&logoColor=white&labelColor=24292f" alt="MariaDB" height="22"> <img src="https://img.shields.io/badge/Linux-57606a?style=flat-square&logo=linux&logoColor=white&labelColor=24292f" alt="Linux" height="22"></p>
 
-<img src="https://img.shields.io/badge/C-57606a?style=flat-square&logo=c&logoColor=white&labelColor=24292f" alt="C" height="22">
-<img src="https://img.shields.io/badge/C%2B%2B-57606a?style=flat-square&logo=cplusplus&logoColor=white&labelColor=24292f" alt="C++" height="22">
-<img src="https://img.shields.io/badge/Python-57606a?style=flat-square&logo=python&logoColor=white&labelColor=24292f" alt="Python" height="22">
-<img src="https://img.shields.io/badge/TypeScript-57606a?style=flat-square&logo=typescript&logoColor=white&labelColor=24292f" alt="TypeScript" height="22">
-<img src="https://img.shields.io/badge/JavaScript-57606a?style=flat-square&logo=javascript&logoColor=white&labelColor=24292f" alt="JavaScript" height="22">
-<img src="https://img.shields.io/badge/Go-57606a?style=flat-square&logo=go&logoColor=white&labelColor=24292f" alt="Go" height="22">
-<img src="https://img.shields.io/badge/Shell-57606a?style=flat-square&logo=gnubash&logoColor=white&labelColor=24292f" alt="Shell" height="22">
-<img src="https://img.shields.io/badge/Lua-57606a?style=flat-square&logo=lua&logoColor=white&labelColor=24292f" alt="Lua" height="22">
-<img src="https://img.shields.io/badge/Nix-57606a?style=flat-square&logo=nixos&logoColor=white&labelColor=24292f" alt="Nix" height="22">
-<img src="https://img.shields.io/badge/Next.js-57606a?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=24292f" alt="Next.js" height="22">
-<img src="https://img.shields.io/badge/FastAPI-57606a?style=flat-square&logo=fastapi&logoColor=white&labelColor=24292f" alt="FastAPI" height="22">
-<img src="https://img.shields.io/badge/Tailwind_CSS-57606a?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=24292f" alt="Tailwind CSS" height="22">
-<img src="https://img.shields.io/badge/Docker-57606a?style=flat-square&logo=docker&logoColor=white&labelColor=24292f" alt="Docker" height="22">
-<img src="https://img.shields.io/badge/NGINX-57606a?style=flat-square&logo=nginx&logoColor=white&labelColor=24292f" alt="NGINX" height="22">
-<img src="https://img.shields.io/badge/MariaDB-57606a?style=flat-square&logo=mariadb&logoColor=white&labelColor=24292f" alt="MariaDB" height="22">
-<img src="https://img.shields.io/badge/Linux-57606a?style=flat-square&logo=linux&logoColor=white&labelColor=24292f" alt="Linux" height="22">
 
 **Elhaiba Hamza** is a Moroccan software builder and a member of the
 [42 Network](https://42.fr). He is the founder of **Mazad**,
