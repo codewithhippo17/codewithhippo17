@@ -13,7 +13,7 @@ a B2B platform for Morocco's vehicle auction market.
 
 ## What he cares about
 
-He is optimistic about the future, pending code review.
+He is optimistic about the future of humanity, pending code review.
 
 ## What he's built
 
